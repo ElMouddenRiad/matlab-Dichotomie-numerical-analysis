@@ -1,0 +1,31 @@
+# MATLAB & Octave
+*.asv
+*.m~
+*.mex*
+*.slx.autosave
+slprj/
+sfprj/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (if future extensions)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+*.lnk
